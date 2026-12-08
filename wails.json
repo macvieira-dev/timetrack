@@ -1,0 +1,9 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "TimeTracker",
+  "outputfilename": "TimeTracker",
+  "author": {
+    "name": "Marco Vieira",
+    "email": "164215372+macvieira-dev@users.noreply.github.com"
+  }
+}

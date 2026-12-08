@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    { "id": "projeto_a_dev", "name": "Projeto A - Dev", "color": "#2563EB" },
+    { "id": "projeto_a_reunioes", "name": "Projeto A - Reuniões", "color": "#DC2626" },
+    { "id": "projeto_b", "name": "Projeto B", "color": "#16A34A" },
+    { "id": "suporte", "name": "Suporte", "color": "#EA580C" }
+  ]
+}

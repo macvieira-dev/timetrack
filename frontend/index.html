@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>TimeTracker</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="app-shell" id="shell" hidden>
+    <nav class="tabs" role="tablist">
+        <button class="tabs__btn tabs__btn--active" role="tab" aria-selected="true" data-tab="timer">⏱ Timetrack</button>
+        <button class="tabs__btn" role="tab" aria-selected="false" data-tab="report">📊 Relatório</button>
+    </nav>
+    <main class="app-shell__content">
+        <section id="tab-timer">
+            <div class="task-list" id="task-list"></div>
+        </section>
+        <section id="tab-report" hidden>
+            <div class="report-view">
+                <div class="report-view__filters">
+                    <label class="field">
+                        <span class="field__label">Data inicial</span>
+                        <input class="field__input" type="date" id="report-from"/>
+                    </label>
+                    <label class="field">
+                        <span class="field__label">Data final</span>
+                        <input class="field__input" type="date" id="report-to"/>
+                    </label>
+                </div>
+                <div class="report-view__actions">
+                    <button class="btn btn--primary" id="report-generate">Gerar</button>
+                    <button class="btn btn--ghost" id="report-export" disabled>⬇ Exportar CSV</button>
+                </div>
+                <div class="report-card" id="report-result" hidden></div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<div class="dialog-overlay" id="recovery" hidden>
+    <div class="dialog">
+        <p>Foi detectada uma interrupção.</p>
+        <p class="dialog__task" id="recovery-task"></p>
+        <p>Deseja:</p>
+        <div class="dialog__actions">
+            <button id="recovery-continue">Continuar</button>
+            <button id="recovery-discard">Descartar período</button>
+        </div>
+    </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

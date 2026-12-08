@@ -1,0 +1,12 @@
+.superpowers/
+
+build/bin
+/timetrack.exe
+/timetrack
+
+data/*.json
+data/*.jsonl
+!data/.gitkeep
+
+# config pessoal (copie config.example.json)
+/config.json

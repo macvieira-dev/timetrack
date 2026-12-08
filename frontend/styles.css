@@ -1,0 +1,294 @@
+/* frontend/styles.css */
+[hidden] {
+  display: none !important;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #1e293b;
+  cursor: pointer;
+}
+
+.task-card--active {
+  background: #1e293b;
+  font-weight: 600;
+}
+
+.task-card__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.task-card__name {
+  flex: 1;
+}
+
+.task-card__timer {
+  font-variant-numeric: tabular-nums;
+}
+
+.task-card__today {
+  color: #94a3b8;
+  font-size: 0.9em;
+}
+
+.task-card__pause {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 1.1em;
+  cursor: pointer;
+}
+
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.dialog {
+  background: #1e293b;
+  color: #e2e8f0;
+  padding: 20px 24px;
+  border-radius: 8px;
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.dialog__task {
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.dialog__actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.dialog__actions button {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: inherit;
+  cursor: pointer;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.app-shell__content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin: 10px 12px;
+  padding: 4px;
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+.tabs__btn {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #94a3b8;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.tabs__btn:hover {
+  color: #e2e8f0;
+}
+
+.tabs__btn--active {
+  background: #334155;
+  color: #f8fafc;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.btn--primary:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.btn--ghost {
+  background: transparent;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+.btn--ghost:hover:not(:disabled) {
+  background: #1e293b;
+  border-color: #475569;
+}
+
+.report-view {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 4px 12px 14px;
+}
+
+.report-view__filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field__label {
+  font-size: 0.75em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #94a3b8;
+}
+
+.field__input {
+  padding: 8px 10px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #1e293b;
+  color: #e2e8f0;
+  font: inherit;
+  color-scheme: dark;
+}
+
+.field__input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+.report-view__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.report-view__actions .btn {
+  flex: 1;
+}
+
+.report-card {
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 6px 12px;
+}
+
+.report-card__empty {
+  margin: 10px 0;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.report-view__table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.report-view__table td {
+  padding: 8px 0;
+  border-bottom: 1px solid #334155;
+}
+
+.report-row__name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-row__bar {
+  height: 4px;
+  margin-top: 6px;
+  margin-right: 12px;
+  background: #0f172a;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.report-row__bar span {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+}
+
+.report-row__value {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.report-card__total {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0 6px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
