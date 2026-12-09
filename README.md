@@ -5,7 +5,10 @@ inicia a tarefa; trocar de card pausa a anterior. Tudo local, sem conta, sem nuv
 
 Feito com **Go + Wails v2**. Frontend em HTML/CSS/JS puro, sem Node nem bundler.
 
-> Adicione aqui um screenshot/GIF: `docs/screenshot.png`
+<p align="center">
+  <img src="docs/timetrack.png" alt="Tela de tarefas" width="340">
+  <img src="docs/relatorio.png" alt="Tela de relatório" width="340">
+</p>
 
 ## Funcionalidades
 
