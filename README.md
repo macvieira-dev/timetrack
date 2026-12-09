@@ -12,6 +12,26 @@ Feito com **Go + Wails v2**. Frontend em HTML/CSS/JS puro, sem Node nem bundler.
   <img src="docs/relatorio.png" alt="Tela de relatório" width="340">
 </p>
 
+## Motivação
+
+Quem trabalha em vários projetos e alterna entre código, alinhamentos, suporte e decisões
+técnicas chega ao fim do dia sem clareza real de para onde o esforço foi. Sem visibilidade,
+perde-se previsibilidade. Planilhas dependem de disciplina manual; ferramentas tradicionais
+criam atrito demais no meio da rotina.
+
+O TimeTracker dá rastreabilidade sem interromper o fluxo de trabalho: um clique troca de
+contexto, e o acumulado do dia fica sempre visível.
+
+### Decisões de projeto
+
+- **Fricção zero ganha de feature.** Em ferramenta de acompanhamento, qualquer clique extra
+  leva ao abandono. Por isso roda offline, com arquivos locais e sem login.
+- **Precisão gera confiança nos dados.** Arredondar o total do dia para HH:MM fazia o número
+  "pular" na tela. O total é exibido com precisão de segundos.
+- **Simplicidade arquitetural.** Go + Wails v2 com frontend em HTML/CSS/JS puro, sem Node nem
+  bundler. Backend dividido por responsabilidade (config, storage, timer, report), com
+  testes unitários, persistência em JSON e histórico append-only em JSONL, num único executável.
+
 ## Funcionalidades
 
 - Cards de tarefa coloridos, com total acumulado do dia (precisão de segundos)

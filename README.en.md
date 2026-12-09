@@ -13,6 +13,26 @@ Built with **Go + Wails v2**. Plain HTML/CSS/JS frontend, no Node and no bundler
   <img src="docs/relatorio.png" alt="Report view" width="340">
 </p>
 
+## Motivation
+
+If you work on several projects and switch between code, meetings, support and technical
+decisions, the end of the day arrives without a real picture of where the effort went.
+Without visibility you lose predictability. Spreadsheets depend on manual discipline;
+traditional tools add too much friction to the daily routine.
+
+TimeTracker gives you traceability without breaking your flow: one click switches context,
+and the day's running total is always visible.
+
+### Design decisions
+
+- **Zero friction beats features.** In a tracking tool, every extra click leads to
+  abandonment. Hence: offline, local files, no login.
+- **Precision builds trust in the data.** Rounding the daily total to HH:MM made the number
+  "jump" on screen. The total is shown with second precision.
+- **Architectural simplicity.** Go + Wails v2 with a plain HTML/CSS/JS frontend, no Node and
+  no bundler. Backend split by responsibility (config, storage, timer, report), with unit
+  tests, JSON persistence and an append-only JSONL history, in a single executable.
+
 ## Features
 
 - Color-coded task cards with today's running total (second precision)
