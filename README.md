@@ -1,5 +1,7 @@
 # TimeTracker
 
+**Português** | [English](README.en.md)
+
 App desktop para controlar as horas dedicadas a cada projeto/tarefa. Um clique no card
 inicia a tarefa; trocar de card pausa a anterior. Tudo local, sem conta, sem nuvem.
 
